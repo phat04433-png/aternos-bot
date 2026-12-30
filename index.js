@@ -7,7 +7,7 @@ app.listen(process.env.PORT || 3000);
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'bowfin.aternos.host',
+    host: 'firefish.aternos.host:50919',
     port: 50919,
     username: 'Bot_Treo_247',
     version: '1.21.4'
