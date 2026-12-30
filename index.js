@@ -14,8 +14,9 @@ app.listen(PORT, () => {
 
 const CONFIG = {
   host: 'Vuacuathan-Dh72.aternos.me',
-  port: 50919,
-  username: 'Bot_Treo_247'
+  port: 50919, // Kiểm tra lại cổng mới nếu vừa Restart server Aternos
+  username: 'Bot_Treo_247',
+  version: '1.21.4'
 };
 
 let isReconnecting = false;
@@ -37,6 +38,7 @@ function createBot() {
     host: CONFIG.host,
     port: CONFIG.port,
     username: CONFIG.username,
+    version: CONFIG.version,
     hideErrors: false
   });
 
