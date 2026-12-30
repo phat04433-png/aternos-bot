@@ -10,7 +10,7 @@ function createBot() {
     host: 'Vuacuathan-Dh72.aternos.me',
     port: 50919,
     username: 'Bot_Treo_247',
-    version: false
+    version: '1.21.4'
   });
 
   bot.on('spawn', () => {
