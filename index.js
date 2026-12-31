@@ -16,7 +16,7 @@ const CONFIG = {
   host: 'Vuacuathan-Dh72.aternos.me',
   port: 50919, // Kiểm tra lại cổng mới nếu vừa Restart server Aternos
   username: 'Bot_Treo_247',
-  version: '1.21.4'
+  version: '26.4.1'
 };
 
 let isReconnecting = false;
