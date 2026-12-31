@@ -14,9 +14,9 @@ app.listen(PORT, () => {
 
 const CONFIG = {
   host: 'Vuacuathan-Dh72.aternos.me',
-  port: 50919, // Kiểm tra lại cổng mới nếu vừa Restart server Aternos
+  port: 50919, // Nhớ sửa lại số cổng mới nếu server Aternos vừa Restart xong bị đổi port
   username: 'Bot_Treo_247',
-  version: '26.4.1'
+  version: '1.21.4'
 };
 
 let isReconnecting = false;
