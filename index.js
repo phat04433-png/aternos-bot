@@ -14,7 +14,7 @@ app.listen(PORT, () => {
 
 const CONFIG = {
  host: 'Vuacuathan-Dh72.aternos.me',
- port: 50919,
+ port: 28775,
  username: 'Bot_Treo_247',
  version: '1.21.4'
 };
